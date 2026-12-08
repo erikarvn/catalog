@@ -12,13 +12,13 @@
   };
 
   var PRODUCTS = [
-    ["Rosa Mosqueta", "Pétalas de rosa mosqueta e óleo de amêndoas. Floral, luminoso e macio como um segredo.", 48, "assets/images/rosamosqueta.jpeg"],
-    ["Lavanda Silvestre", "Lavanda selvagem e manteiga de karité. Acalma a pele e deixa o banho mais lento.", 46, "assets/images/lavanda.jpeg"],
-    ["Aveia e Mel", "Aveia e mel numa espuma doce. O cuidado que a pele sensível reconhece na hora.", 42, "assets/images/me"],
-    ["Jasmim", "Jasmim noturno e um fundo morno de baunilha. O perfume fica na toalha.", 54, "assets/images/soap-04.svg"],
-    ["Cítricos do Vale", "Laranja, limão e um toque de hortelã. Frescor que acorda o corpo inteiro.", 38, "assets/images/soap-05.svg"],
-    ["Argila Rosa", "Argila rosa e água de rosas. Limpa com delicadeza e deixa um viço lindo.", 45, "assets/images/soap-06.svg"],
-    ["Alecrim e Sálvia", "Alecrim e sálvia num aroma herbal fresco. Limpa o dia e perfuma a pele.", 41, "assets/images/soap-07.svg"],
+    ["Rosa Mosqueta", "Pétalas de rosa mosqueta com argila rosa. Floral, luminoso e macio como um segredo.", 20, "assets/images/rosamosqueta.jpeg"],
+    ["Massageador Diferentes Aromas.", "Massageador com diferentes aromas. Acalma a pele e deixa o banho mais lento.", 20, "assets/images/lavanda.jpeg"],
+    ["Hidratante de Mel", "Mel numa espuma doce. O cuidado que a pele sensível reconhece na hora.", 15, "assets/images/mel1.jpeg"],
+    ["Hidratante mágicos para crianças", "Mágicos para crianças com frutas e flores. O cuidado que a pele sensível reconhece na hora.", 20, "assets/images/crianca.jpeg"],
+    ["Hidratante mágicos", "Frescor que acorda o corpo inteiro.", 20, "assets/images/sorpresa.jpeg"],
+    ["Vaunilla, Coco e Mel", "Vaunilla, Coco e Mel. Limpa com delicadeza e deixa um viço lindo.", 15, "assets/images/mix.jpeg"],
+    ["Kit para presentear", "Kit para presentear com 3 sabonetes. Limpa o dia e perfuma a pele.", 45, "assets/images/kit.jpeg"],
     ["Coco e Baunilha", "Óleo de coco e baunilha. Espuma cremosa, quase uma sobremesa.", 43, "assets/images/soap-08.svg"],
     ["Calêndula", "Flores de calêndula e azeite. Sol líquido para a pele que quer brilhar.", 47, "assets/images/soap-09.svg"],
     ["Chá Verde", "Chá verde e pepino. Leve, vegetal e impossivelmente fresco.", 44, "assets/images/soap-10.svg"],
